@@ -92,7 +92,7 @@ pub struct Settings {
     pub recent_searches: Vec<String>,
     /// When an opened thread counts as read.
     pub mark_read: MarkRead,
-    /// Space, at the bottom of a message, opens the next unread conversation (Mac app).
+    /// Space, at the bottom of a message, opens the next unread conversation (desktop app).
     /// Off unless turned on.
     pub space_next_unread: bool,
     /// How often to check Gmail for new mail, in seconds.
